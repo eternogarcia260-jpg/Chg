@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">GestoCam</string>
+    <string name="accessibility_service_label">GestoCam — Control por Gestos</string>
+    <string name="accessibility_service_description">Permite que los gestos detectados por la cámara frontal ejecuten acciones de navegación (Atrás, Inicio, Recientes, Scroll) sin leer el contenido de tu pantalla.</string>
+    <string name="fgs_channel_name">Detector de Gestos Activo</string>
+    <string name="fgs_channel_desc">Notificación permanente mientras GestoCam detecta gestos en segundo plano.</string>
+    <string name="fgs_notification_title">GestoCam detector activo</string>
+    <string name="fgs_notification_text">Cámara frontal escuchando tus gestos para controlar el móvil.</string>
+    <string name="fgs_action_stop">Detener</string>
+    <string name="qs_tile_label">GestoCam</string>
+    <string name="qs_tile_active">Detector activo</string>
+    <string name="qs_tile_inactive">En pausa</string>
+</resources>

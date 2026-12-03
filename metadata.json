@@ -1,0 +1,6 @@
+{
+  "name": "GestoCam",
+  "description": "Controla tu móvil sin tocar la pantalla usando la cámara frontal como detector de gestos en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
